@@ -54,7 +54,7 @@ I help organisations keep their technology reliable, secure and easy to use, fro
 
 ## Connect with me
 
-- 💼 LinkedIn: [Shahrukh Khan](https://www.linkedin.com/in/shahrukh-khan-44bb6b1b7)
+- 💼 LinkedIn: [Shahrukh Khan](https://www.linkedin.com/in/shahrukh-khan-1b2709178)
 - 📧 Email: [shahrukhkhan16730@gmail.com](mailto:shahrukhkhan16730@gmail.com)
 - 🐙 GitHub: [@shahrukhkhan16730](https://github.com/shahrukhkhan16730)
 - 📍 Location: Bahrain
